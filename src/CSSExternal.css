@@ -1,0 +1,18 @@
+/* This is an global file, we can use it anywhere */
+.container{
+    color: black;
+    background-color: plum;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.con{
+    color: blueviolet;
+    background-color: peru;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

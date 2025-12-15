@@ -1,0 +1,8 @@
+.mystyle{
+    color: black;
+    background-color: plum;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
